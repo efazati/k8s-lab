@@ -1,0 +1,14 @@
+title: "Kubernetes Cluster"
+description: "3-node Kubernetes cluster"
+
+duration: 4
+duration_unit: "hours"
+
+boxes:
+  - title: "k8s-node-1"
+    recipe_title: "Kubernetes Cluster"
+    export_kubeconfig: true
+  - title: "k8s-node-2"
+    recipe_title: "Kubernetes Cluster"
+  - title: "k8s-node-3"
+    recipe_title: "Kubernetes Cluster"
